@@ -1,16 +1,34 @@
-## Hi there 👋
+# hey, I'm Ravi 👨‍💻
 
-<!--
-**rcb1409/rcb1409** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```js
+const developer = {
+  education: {
+    degree: "Master of Science",
+    major: "Computer Science",
+    university: "North Carolina State University",
+    gpa: "4.0/4.0",
+  },
+  currently: [
+    "Research Intern @ NCSU (RAG + HITL Chatbot Experiments)",
+    "Exploring AI-powered full-stack and cloud solutions"
+  ],
+  interests: [
+    "Full-Stack Development",
+    "Cloud & DevOps",
+    "Generative AI",
+  ],
+  technologies: {
+    languages: ["Python", "JavaScript", "TypeScript", "Java", "C++", "Ruby", "SQL"],
+    libraries_frameworks: {
+      dev: ["Next.js", "React", "Django REST", "Node.js", "Flutter"],
+      Cloud: ["GCP (Associate Cloud Engineer Certified), AWS (S3, IAM), Ansible, Docker, Kubernetes, Terraform, GitHub Actions"],
+      GenAI: ["LangChain", "ChromaDB", "OpenAI/Groq APIs", "Ollama"]
+      
+    },
+  },
+  socials: {
+    email: "ravichandubollepalli@gmail.com",
+    linkedin: "www.linkedin.com/in/ravi-chandu-bollepalli",
+    portfolio: "rcb1409.github.io/ravi-chandu-bollepalli-portfolio"
+  }
+};
